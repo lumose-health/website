@@ -4,6 +4,20 @@
 
 ### 📦 Dependencies
 
+- chore(deps): update dependency shadcn to v4.23.1 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#842](https://github.com/lumose-health/website/pull/842))
+- chore(deps): lock file maintenance [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#840](https://github.com/lumose-health/website/pull/840))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#841](https://github.com/lumose-health/website/pull/841))
+
+<!-- changelog-cutoff:2026-11-28T19:43:45Z -->
+
+
+## 2026-11-28
+
+### 📦 Dependencies
+
 - chore(deps): update dependency lucide-react to v1.80.0 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#839](https://github.com/lumose-health/website/pull/839))
 - chore(deps): update typescript type definitions [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#837](https://github.com/lumose-health/website/pull/837))
 
