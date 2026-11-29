@@ -4,6 +4,20 @@
 
 ### 📦 Dependencies
 
+- chore(deps): update dependency tar to v7.5.24 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#847](https://github.com/lumose-health/website/pull/847))
+- chore(deps): update dependency @types/node to v26.6.11 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#845](https://github.com/lumose-health/website/pull/845))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#846](https://github.com/lumose-health/website/pull/846))
+
+<!-- changelog-cutoff:2026-11-29T20:06:15Z -->
+
+
+## 2026-11-29
+
+### 📦 Dependencies
+
 - chore(deps): update typescript type definitions [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#843](https://github.com/lumose-health/website/pull/843))
 
 ### ❓ Uncategorized
