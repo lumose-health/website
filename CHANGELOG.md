@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-11-29
+
+### 📦 Dependencies
+
+- chore(deps): update typescript type definitions [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#843](https://github.com/lumose-health/website/pull/843))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#844](https://github.com/lumose-health/website/pull/844))
+
+<!-- changelog-cutoff:2026-11-29T06:08:08Z -->
+
+
 ## 2026-11-28
 
 ### 📦 Dependencies
