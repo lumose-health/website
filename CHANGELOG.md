@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-02
+
+### 📦 Dependencies
+
+- chore(deps): update dependency recharts to v3.11.2 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#853](https://github.com/lumose-health/website/pull/853))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#854](https://github.com/lumose-health/website/pull/854))
+
+<!-- changelog-cutoff:2026-12-02T01:33:45Z -->
+
+
 ## 2026-12-01
 
 ### 📦 Dependencies
