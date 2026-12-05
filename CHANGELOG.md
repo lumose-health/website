@@ -4,6 +4,19 @@
 
 ### 📦 Dependencies
 
+- chore(deps): update dependency tailwind-merge to v3.7.3 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#868](https://github.com/lumose-health/website/pull/868))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#870](https://github.com/lumose-health/website/pull/870))
+
+<!-- changelog-cutoff:2026-12-05T06:35:20Z -->
+
+
+## 2026-12-05
+
+### 📦 Dependencies
+
 - chore(deps): update dependency lucide-react to v1.85.0 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#864](https://github.com/lumose-health/website/pull/864))
 
 ### ❓ Uncategorized
