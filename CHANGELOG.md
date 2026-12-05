@@ -4,6 +4,20 @@
 
 ### 📦 Dependencies
 
+- chore(deps): update dependency fumadocs-core to v16.19.9 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#872](https://github.com/lumose-health/website/pull/872))
+- chore(deps): lock file maintenance [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#869](https://github.com/lumose-health/website/pull/869))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#871](https://github.com/lumose-health/website/pull/871))
+
+<!-- changelog-cutoff:2026-12-05T20:03:59Z -->
+
+
+## 2026-12-05
+
+### 📦 Dependencies
+
 - chore(deps): update dependency tailwind-merge to v3.7.3 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#868](https://github.com/lumose-health/website/pull/868))
 
 ### ❓ Uncategorized
