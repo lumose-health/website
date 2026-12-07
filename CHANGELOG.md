@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-07
+
+### 📦 Dependencies
+
+- chore(deps): update dependency fumadocs-core to v16.19.10 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#882](https://github.com/lumose-health/website/pull/882))
+- chore(deps): update dependency shadcn to v4.24.0 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#880](https://github.com/lumose-health/website/pull/880))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#881](https://github.com/lumose-health/website/pull/881))
+
+<!-- changelog-cutoff:2026-12-07T06:49:52Z -->
+
+
 ## 2026-12-06
 
 ### 📦 Dependencies
