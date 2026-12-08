@@ -4,6 +4,19 @@
 
 ### 📦 Dependencies
 
+- chore(deps): update dependency shadcn to v4.24.1 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#888](https://github.com/lumose-health/website/pull/888))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#889](https://github.com/lumose-health/website/pull/889))
+
+<!-- changelog-cutoff:2026-12-08T01:34:13Z -->
+
+
+## 2026-12-08
+
+### 📦 Dependencies
+
 - chore(deps): update dependency fumadocs-mdx to v15.6.6 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#886](https://github.com/lumose-health/website/pull/886))
 - chore(deps): update dependency fumadocs-ui to v16.19.10 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#883](https://github.com/lumose-health/website/pull/883))
 
