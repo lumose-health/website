@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-09
+
+### 📦 Dependencies
+
+- fix(deps): update dependency motion to v15 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#892](https://github.com/lumose-health/website/pull/892))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#894](https://github.com/lumose-health/website/pull/894))
+
+<!-- changelog-cutoff:2026-12-09T20:11:55Z -->
+
+
 ## 2026-12-08
 
 ### 📦 Dependencies
