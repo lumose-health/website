@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-10
+
+### 📦 Dependencies
+
+- chore(deps): update dependency js-yaml to v5.5.1 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#895](https://github.com/lumose-health/website/pull/895))
+- chore(deps): update dependency fumadocs-core to v16.20.0 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#885](https://github.com/lumose-health/website/pull/885))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#896](https://github.com/lumose-health/website/pull/896))
+
+<!-- changelog-cutoff:2026-12-10T13:31:34Z -->
+
+
 ## 2026-12-09
 
 ### 📦 Dependencies
