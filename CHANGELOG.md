@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026-12-14
+
+### 📦 Dependencies
+
+- chore(deps): update dependency fumadocs-ui to v16.20.4 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#920](https://github.com/lumose-health/website/pull/920))
+- chore(deps): update dependency fumadocs-core to v16.20.4 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#919](https://github.com/lumose-health/website/pull/919))
+- chore(deps): update dependency @types/node to v26.6.12 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#918](https://github.com/lumose-health/website/pull/918))
+- chore(deps): update dependency fumadocs-core to v16.20.3 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#913](https://github.com/lumose-health/website/pull/913))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#917](https://github.com/lumose-health/website/pull/917))
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#916](https://github.com/lumose-health/website/pull/916))
+
+<!-- changelog-cutoff:2026-12-14T07:30:51Z -->
+
+
 ## 2026-12-13
 
 ### 📦 Dependencies
