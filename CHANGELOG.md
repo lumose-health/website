@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-16
+
+### 📦 Dependencies
+
+- chore(deps): update dependency fumadocs-core to v16.20.5 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#925](https://github.com/lumose-health/website/pull/925))
+- chore(deps): update dependency lucide-react to v1.91.0 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#923](https://github.com/lumose-health/website/pull/923))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#924](https://github.com/lumose-health/website/pull/924))
+
+<!-- changelog-cutoff:2026-12-16T16:53:16Z -->
+
+
 ## 2026-12-15
 
 ### 📦 Dependencies
