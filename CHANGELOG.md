@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-18
+
+### 📦 Dependencies
+
+- chore(deps): update dependency @types/react to v19.3.4 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#928](https://github.com/lumose-health/website/pull/928))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#929](https://github.com/lumose-health/website/pull/929))
+
+<!-- changelog-cutoff:2026-12-18T04:25:11Z -->
+
+
 ## 2026-12-17
 
 ### 📦 Dependencies
