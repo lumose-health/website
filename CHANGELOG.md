@@ -4,6 +4,19 @@
 
 ### 📦 Dependencies
 
+- chore(deps): update dependency motion to v15.0.3 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#938](https://github.com/lumose-health/website/pull/938))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#941](https://github.com/lumose-health/website/pull/941))
+
+<!-- changelog-cutoff:2026-12-18T21:45:55Z -->
+
+
+## 2026-12-18
+
+### 📦 Dependencies
+
 - chore(deps): update dependency tw-animate-css to v1.5.0 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#935](https://github.com/lumose-health/website/pull/935))
 
 ### ❓ Uncategorized
