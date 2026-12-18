@@ -4,6 +4,21 @@
 
 ### 📦 Dependencies
 
+- chore(deps): update dependency fumadocs-ui to v16.20.6 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#933](https://github.com/lumose-health/website/pull/933))
+- chore(deps): update dependency fumadocs-core to v16.20.6 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#932](https://github.com/lumose-health/website/pull/932))
+- chore(deps): update dependency tsx to v4.23.16 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#930](https://github.com/lumose-health/website/pull/930))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#931](https://github.com/lumose-health/website/pull/931))
+
+<!-- changelog-cutoff:2026-12-18T12:12:53Z -->
+
+
+## 2026-12-18
+
+### 📦 Dependencies
+
 - chore(deps): update dependency @types/react to v19.3.4 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#928](https://github.com/lumose-health/website/pull/928))
 
 ### ❓ Uncategorized
