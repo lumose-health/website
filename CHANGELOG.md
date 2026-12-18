@@ -4,6 +4,19 @@
 
 ### 📦 Dependencies
 
+- chore(deps): update dependency tw-animate-css to v1.5.0 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#935](https://github.com/lumose-health/website/pull/935))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#937](https://github.com/lumose-health/website/pull/937))
+
+<!-- changelog-cutoff:2026-12-18T21:45:09Z -->
+
+
+## 2026-12-18
+
+### 📦 Dependencies
+
 - chore(deps): update dependency lucide-react to v1.92.0 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#934](https://github.com/lumose-health/website/pull/934))
 - chore(deps): update dependency fumadocs-ui to v16.20.6 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#933](https://github.com/lumose-health/website/pull/933))
 
