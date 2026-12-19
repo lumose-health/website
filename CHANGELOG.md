@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-19
+
+### 📦 Dependencies
+
+- chore(deps): lock file maintenance [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#945](https://github.com/lumose-health/website/pull/945))
+- fix(deps): update dependency next to v16.5.2 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#939](https://github.com/lumose-health/website/pull/939))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#942](https://github.com/lumose-health/website/pull/942))
+
+<!-- changelog-cutoff:2026-12-19T11:41:55Z -->
+
+
 ## 2026-12-18
 
 ### 📦 Dependencies
