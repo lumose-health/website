@@ -4,6 +4,15 @@
 
 ### 📦 Dependencies
 
+- fix(deps): update dependency next to v16.5.3 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#947](https://github.com/lumose-health/website/pull/947))
+
+<!-- changelog-cutoff:2026-12-20T11:50:10Z -->
+
+
+## 2026-12-20
+
+### 📦 Dependencies
+
 - chore(deps): update dependency lucide-react to v1.93.0 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#944](https://github.com/lumose-health/website/pull/944))
 
 ### ❓ Uncategorized
