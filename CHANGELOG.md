@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-21
+
+### 📦 Dependencies
+
+- chore(deps): update dependency lucide-react to v1.94.0 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#948](https://github.com/lumose-health/website/pull/948))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#950](https://github.com/lumose-health/website/pull/950))
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#949](https://github.com/lumose-health/website/pull/949))
+
+<!-- changelog-cutoff:2026-12-21T14:34:39Z -->
+
+
 ## 2026-12-20
 
 ### 📦 Dependencies
