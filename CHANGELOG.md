@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-22
+
+### 📦 Dependencies
+
+- chore(deps): update dependency @base-ui/react to v1.10.0 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#951](https://github.com/lumose-health/website/pull/951))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#952](https://github.com/lumose-health/website/pull/952))
+
+<!-- changelog-cutoff:2026-12-22T13:42:57Z -->
+
+
 ## 2026-12-21
 
 ### 📦 Dependencies
