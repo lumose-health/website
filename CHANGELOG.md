@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-25
+
+### 📦 Dependencies
+
+- chore(deps): update dependency js-yaml to v5.6.1 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#953](https://github.com/lumose-health/website/pull/953))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#954](https://github.com/lumose-health/website/pull/954))
+
+<!-- changelog-cutoff:2026-12-25T13:18:22Z -->
+
+
 ## 2026-12-22
 
 ### 📦 Dependencies
