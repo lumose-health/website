@@ -4,6 +4,19 @@
 
 ### 📦 Dependencies
 
+- chore(deps): update dependency tsx to v4.23.17 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#963](https://github.com/lumose-health/website/pull/963))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#964](https://github.com/lumose-health/website/pull/964))
+
+<!-- changelog-cutoff:2027-01-01T23:24:31Z -->
+
+
+## 2027-01-01
+
+### 📦 Dependencies
+
 - chore(deps): update dependency js-yaml to v5.6.2 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#961](https://github.com/lumose-health/website/pull/961))
 
 ### ❓ Uncategorized
