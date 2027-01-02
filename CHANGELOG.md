@@ -1,5 +1,19 @@
 # Changelog
 
+## 2027-01-02
+
+### 📦 Dependencies
+
+- chore(deps): lock file maintenance [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#967](https://github.com/lumose-health/website/pull/967))
+- chore(deps): update dependency tsx to v4.23.18 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#965](https://github.com/lumose-health/website/pull/965))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#966](https://github.com/lumose-health/website/pull/966))
+
+<!-- changelog-cutoff:2027-01-02T05:17:25Z -->
+
+
 ## 2027-01-01
 
 ### 📦 Dependencies
