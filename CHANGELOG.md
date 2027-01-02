@@ -4,6 +4,20 @@
 
 ### 📦 Dependencies
 
+- chore(deps): update dependency motion to v15.0.4 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#969](https://github.com/lumose-health/website/pull/969))
+- chore(deps): lock file maintenance [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#967](https://github.com/lumose-health/website/pull/967))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#968](https://github.com/lumose-health/website/pull/968))
+
+<!-- changelog-cutoff:2027-01-02T13:16:04Z -->
+
+
+## 2027-01-02
+
+### 📦 Dependencies
+
 - chore(deps): lock file maintenance [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#967](https://github.com/lumose-health/website/pull/967))
 - chore(deps): update dependency tsx to v4.23.18 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#965](https://github.com/lumose-health/website/pull/965))
 
