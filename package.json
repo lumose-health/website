@@ -22,7 +22,7 @@
     "cmdk": "^1.1.1",
     "motion": "^15.0.0",
     "fumadocs-core": "^16.8.5",
-    "fumadocs-mdx": "^15.0.0",
+    "fumadocs-mdx": "^16.0.0",
     "fumadocs-ui": "^16.8.5",
     "js-yaml": "^5.0.0",
     "lucide-react": "^1.7.0",
