@@ -4,6 +4,19 @@
 
 ### 📦 Dependencies
 
+- chore(deps): update dependency lucide-react to v1.97.0 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#970](https://github.com/lumose-health/website/pull/970))
+
+### ❓ Uncategorized
+
+- [Changelog] Update CHANGELOG.md [@glycemicgpt-release](https://github.com/glycemicgpt-release) ([#972](https://github.com/lumose-health/website/pull/972))
+
+<!-- changelog-cutoff:2027-01-02T13:17:37Z -->
+
+
+## 2027-01-02
+
+### 📦 Dependencies
+
 - chore(deps): update dependency motion to v15.0.4 [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#969](https://github.com/lumose-health/website/pull/969))
 - chore(deps): lock file maintenance [@glycemicgpt-renovate](https://github.com/glycemicgpt-renovate) ([#967](https://github.com/lumose-health/website/pull/967))
 
